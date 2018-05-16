@@ -1,3 +1,5 @@
+* [Home](Home)
+
 **RAILS**
 * [Assets](Assets)
 * [Controllers](Controllers)
