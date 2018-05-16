@@ -1,6 +1,6 @@
 [(Documentation)](https://activeadmin.info/documentation.html)
 
-### _app/admin/*_
+### [_app/admin/*_](../tree/master/app/admin)
 ActiveAdmin resources and pages are located here. Each resource file corresponds to a model in the main Rails app, and it is basically a set of views and a controller in one. To register a new model, run the command:
 
 ```
@@ -35,17 +35,17 @@ The menu bar for ActiveAdmin is ordered according to the `menu priority` specifi
 
 ---
 
-### _app/assets/stylesheets/active_admin.scss_
+### [_app/assets/stylesheets/active_admin.scss_](../tree/master/app/assets/stylesheets/active_admin.scss)
 The project-specific CSS associated with ActiveAdmin pages is found here. This file is basically what makes ActiveAdmin look like the user-facing site. It does this by overriding a bunch of official ActiveAdmin CSS styles. (We couldn't find a better way to change the layout and visuals. ActiveAdmin really is not friendly when it comes to customizing the look.)
 
 ---
 
-### _app/views/admin_users/*_
+### [_app/views/admin_users/*_](../tree/master/app/views/admin_users)
 ActiveAdmin is linked to Devise. The relevant views are located here.
 
 ---
 
-### _config/initializers/active_admin.rb_
+### [_config/initializers/active_admin.rb_](../tree/master/config/initializers/active_admin.rb)
 This is the ActiveAdmin initializer. In the initializer, you can configure the site title, namespace, root path, batch actions, footer, and more. Initializers are run at boot, so if you change an initializer, you must restart the server
 to see your changes.
 
