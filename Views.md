@@ -1,2 +1,2 @@
-### _app/views/*_
+### [_app/views/*_](..tree/master/app/views)
 These are the views.
