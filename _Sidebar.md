@@ -1,4 +1,4 @@
-* [Instructions](Instructions)
+* [Project Instructions](Home)
 * [Git](Git)
 
 **RAILS**
