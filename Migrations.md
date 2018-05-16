@@ -1,22 +1,19 @@
-This is where migrations live. Migrations are how you change the 
-<b>structure</b> of the database. For example: you have a user model, and that 
-user model contains certain fields. These fields are stored as columns in a 
-'Users' table in the database. You can view the current database structure in 
-<i>db/schema.rb</i>.
+This is where migrations live. Migrations are how you change the **structure** of the database. For example: you have a user model, and that user model contains certain fields. These fields are stored as columns in a 'Users' table in the database. You can view the current database structure in _db/schema.rb_.
 
 Migrations are created by running the following command:
 
-<code>&emsp;rails g migration MigrationName</code>
+```
+    rails g migration MigrationName
+```
 
-• <b>DO NOT</b> ever change the <i>db/schema.rb</i> file 
-directly. It won't work, and it will mess things up. If you want to change the 
-database, you must create a migration, <b>even for small changes</b>. 
+• **DO NOT** ever change the _db/schema.rb_ file directly. It won't work, and it will mess things up. If you want to change the database, you must create a migration, **even for small changes**. 
 
-• <b>DO NOT</b> create the migration file manually; the file names are generated 
-with timestamps, which is how Rails knows in which order to run the migrations.
+• **DO NOT** create the migration file manually; the file names are generated with timestamps, which is how Rails knows in which order to run the migrations.
 
-• <b>DO NOT</b> ever delete or modify migrations. Again, it messes things up.
+• *DO NOT** ever delete or modify migrations. Again, it messes things up.
 
 New migrations are applied to the database by executing the following command:
 
-<code>&emsp;rake db:migrate</code>
+```
+    rake db:migrate
+```
