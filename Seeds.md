@@ -1,4 +1,4 @@
-### _db/seeds.rb_
+### [_db/seeds.rb_](../tree/master/db/seeds.rb)
 Seeds are how you change the **information** in the database.
 
 To 'seed' the database (create the records specified in _db/seeds.rb_), 
