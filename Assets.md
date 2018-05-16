@@ -1,5 +1,5 @@
 ### [_app/assets/*_](../tree/master/app/assets)
-Assets include images, javascripts (_.js_ and _.coffee_), and stylesheets (_.scss_). Our stylesheets are written in Sass, a popular CSS extension language. _application.scss_ contains most of the styles that appear on the user-facing site, while _active_admin.scss_ contains the styles found on the admin site.
+Assets include images, javascripts (_.js_ and _.coffee_), and stylesheets (_.scss_). Our stylesheets are written in Sass, a popular CSS extension language. [_application.scss_](../blob/master/app/assets/stylesheets/application.scss) contains most of the styles that appear on the user-facing site, while [_active_admin.scss_](../blob/master/app/assets/stylesheets/active_admin.scss) contains the styles found on the admin site.
 
 ---
 
