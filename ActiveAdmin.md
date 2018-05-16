@@ -4,17 +4,17 @@
 ActiveAdmin resources and pages are located here. Each resource file corresponds to a model in the main Rails app, and it is basically a set of views and a controller in one. To register a new model, run the command:
 
 ```
-    rails g active_admin:resource SingularName
+   rails g active_admin:resource SingularName
 ```
 
 You can also register a page that is not connected to a model by manually creating a _.rb_ file and pasting the following code:
 
 ```
-    ActiveAdmin.register_page "Example" do
-        content do
-            # Stuff
-        end
-    end
+   ActiveAdmin.register_page "Example" do
+      content do
+         # Stuff
+      end
+   end
 ```
 
 The menu bar for ActiveAdmin is ordered according to the `menu priority` specified at the tops of these _.rb_ files. Including `menu false` will remove the resource or page from the menu bar.
