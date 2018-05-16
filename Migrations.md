@@ -6,7 +6,7 @@ user model contains certain fields. These fields are stored as columns in a
 
 Migrations are created by running the following command:
 
-<code">&emsp;rails g migration MigrationName</code>
+<code>&emsp;rails g migration MigrationName</code>
 
 • <b>DO NOT</b> ever change the <i>db/schema.rb</i> file 
 directly. It won't work, and it will mess things up. If you want to change the 
