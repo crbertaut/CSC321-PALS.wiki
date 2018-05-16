@@ -16,9 +16,9 @@ You should _**always work on a non-master branch**_. Additionally, if you're mak
 `git remote prune RemoteName` —&ensp;Deletes local versions of remote branches that no longer exist. 'RemoteName' is usually 'origin' (see results of `git branch -a`).
 
 ### —Pulling—
-`git pull origin master` —&ensp;
-
 You should _**always pull first**_.
+
+`git pull origin master` —&ensp;
 
 ### —Merging—
 
