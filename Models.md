@@ -1,2 +1,2 @@
-### _app/models/*_
+### [_app/models/*_](../tree/master/app/models)
 This is where the project's models live. 
