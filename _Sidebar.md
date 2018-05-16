@@ -9,3 +9,5 @@
 • [Routes](Routes)
 
 • [Seeds](Seeds)
+
+• [Views](Views)
