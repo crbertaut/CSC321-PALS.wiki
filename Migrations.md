@@ -1,3 +1,4 @@
+### _db/migrate/*_
 This is where migrations live. Migrations are how you change the **structure** of the database. For example: you have a user model, and that user model contains certain fields. These fields are stored as columns in a 'Users' table in the database. You can view the current database structure in _db/schema.rb_.
 
 Migrations are created by running the following command:
