@@ -1,0 +1,3 @@
+[(Documentation)](https://github.com/alexreisner/geocoder/blob/master/README.md)
+
+Geocoder can determine latitude and longitude coordinates based on a street address, and vice versa. It also processes distance queries. We included this gem because ultimately we'd like the PALS administration to be able to filter and/or sort volunteers based on distance from the shelter. Street address, city, state, zipcode, and latitude/longitude are already fields for Users and Organizations, but the filtering and sorting functionalities have not yet been implemented. Future groups should probably double check with the client to confirm this is something they want.
