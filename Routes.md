@@ -1,0 +1,1 @@
+Routes are basically the URL paths that the site takes.
