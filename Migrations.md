@@ -3,7 +3,7 @@ This is where migrations live. Migrations are how you change the **structure** o
 Migrations are created by running the following command:
 
 ```
-    rails g migration MigrationName
+   rails g migration MigrationName
 ```
 
 • **DO NOT** ever change the _db/schema.rb_ file directly. It won't work, and it will mess things up. If you want to change the database, you must create a migration, **even for small changes**. 
@@ -15,5 +15,5 @@ Migrations are created by running the following command:
 New migrations are applied to the database by executing the following command:
 
 ```
-    rake db:migrate
+   rake db:migrate
 ```
