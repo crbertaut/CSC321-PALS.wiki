@@ -1,5 +1,3 @@
-# Assets
-
 ### <i>app/assets/*</i>
 Assets include images, javascripts (<i>.js</i> and <i>.coffee</i>), and 
 stylesheets (<i>.scss</i>). Our stylesheets are written in Sass, a popular CSS
