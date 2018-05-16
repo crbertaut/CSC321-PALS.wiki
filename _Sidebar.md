@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Instructions](Instructions)
 
 **RAILS**
 * [Assets](Assets)
