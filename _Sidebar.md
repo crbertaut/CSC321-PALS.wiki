@@ -9,7 +9,5 @@
 * [Seeds](Seeds)
 * [Views](Views)
 
-<br>
-
 **GEMS**
 * [ActiveAdmin](ActiveAdmin)
