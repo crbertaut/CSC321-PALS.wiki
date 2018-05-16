@@ -4,6 +4,6 @@ Assets include images, javascripts (_.js_ and _.coffee_), and stylesheets (_.scs
 ---
 
 ### _app/vendor/assets/*_
-'Vendor' assets are third party resources. The PALS project includes assets from [Masked Input] (for formatting fields as you type) and [HTML Kickstart](http://www.99lime.com/elements/) (for certain style elements, like buttons).
+'Vendor' assets are third party resources. The PALS project includes assets from [Masked Input](Masked_Input) (for formatting fields as you type) and [HTML Kickstart](http://www.99lime.com/elements/) (for certain style elements, like buttons).
 
 (We suspect that vendor assets should remain unchanged, but we haven't always abided by this rule; specifically, we've modified `fieldset` in _stylesheets/kickstart-forms.scss_, and probably some stuff in _stylesheets/kickstart-buttons.scss_. In the future, however, when you want to change elements in the vendor stylesheets, you should probably just override them with something in _application.scss_ or _active_admin.scss_ in the project's main assets folder...)
