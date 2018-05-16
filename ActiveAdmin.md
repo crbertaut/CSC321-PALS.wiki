@@ -9,7 +9,7 @@ ActiveAdmin resources and pages are located here. Each resource file corresponds
 
 You can also register a page that is not connected to a model by manually creating a _.rb_ file and pasting the following code:
 
-```
+```ruby
    ActiveAdmin.register_page "Example" do
       content do
          # Stuff
