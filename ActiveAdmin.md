@@ -1,4 +1,6 @@
-[(documentation)](https://activeadmin.info/documentation.html)
+[(Documentation)](https://activeadmin.info/documentation.html)
+
+---
 
 ### _app/admin/*_
 ActiveAdmin resources and pages are located here. Each resource file corresponds to a model in the main Rails app, and it is basically a set of views and a controller in one. To register a new model, run the command:
