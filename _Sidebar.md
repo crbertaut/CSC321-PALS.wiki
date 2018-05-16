@@ -1,13 +1,13 @@
-• [Assets](Assets)
+**RAILS**
+* [Assets](Assets)
+* [Controllers](Controllers)
+* [Migrations](Migrations)
+* [Models](Models)
+* [Routes](Routes)
+* [Seeds](Seeds)
+* [Views](Views)
 
-• [Controllers](Controllers)
+<br>
 
-• [Migrations](Migrations)
-
-• [Models](Models)
-
-• [Routes](Routes)
-
-• [Seeds](Seeds)
-
-• [Views](Views)
+**GEMS**
+* [ActiveAdmin](ActiveAdmin)
