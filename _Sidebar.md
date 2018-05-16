@@ -1,4 +1,5 @@
 * [Instructions](Instructions)
+* [Git](Git)
 
 **RAILS**
 * [Assets](Assets)
