@@ -51,5 +51,4 @@ to see your changes.
 
 ---
 
-(We also have <b>ActiveAdmin Addons</b> installed, whose initializer can be found in
-_config/initializers/activeadmin_addons.rb_. Addons is mainly there for the numeric range filter option, but it has many more features that future groups may find useful. The documentation is [here](https://github.com/platanus/activeadmin_addons/blob/master/README.md).
+(We also have <b>ActiveAdmin Addons</b> installed, whose initializer can be found in _config/initializers/activeadmin_addons.rb_. Addons is mainly there for the numeric range filter option, but it has many more features that future groups may find useful. The documentation is [here](https://github.com/platanus/activeadmin_addons/blob/master/README.md).
