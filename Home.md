@@ -8,4 +8,4 @@ To view a list of useful Git commands, click on [Git](Git), also in the sidebar.
 
 To brush up on the structure of the Rails directory and its terminology, start with the RAILS section of this wiki.
 
-To learn more about the Ruby gems associated with this project, see the GEMS section of this wiki.
+To learn more about the major Ruby gems associated with this project, see the GEMS section of this wiki.
