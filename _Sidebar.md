@@ -1,4 +1,4 @@
-* [Project Instructions](Home)
+* [Home](Home)
 * [Git](Git)
 * [Heroku](Heroku)
 
