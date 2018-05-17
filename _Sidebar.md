@@ -1,4 +1,4 @@
-* [Introduction](Introduction)
+* [Home](Home)
 * [Getting started](Getting-started)
 * [Heroku](Heroku)
 * [Git](Git)
