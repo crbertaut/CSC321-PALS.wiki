@@ -13,13 +13,13 @@
 
 **GEMS**
 * [ActiveAdmin](ActiveAdmin)
-* [Better Errors](BetterErrors)
+* [Better Errors](Better-Errors)
 * [Bootstrap](Bootstrap)
 * [Chartkick](Chartkick)
 * [Devise](Devise)
 * [Geocoder](Geocoder)
 * [Groupdate](Groupdate)
 * [HTML2HAML](HTML2HAML)
-* [Masked Input](MaskedInput)
+* [Masked Input](Masked-Input)
 * [Paperclip](Paperclip)
 * [WickedPDF](WickedPDF)
