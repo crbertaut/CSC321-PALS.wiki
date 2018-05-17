@@ -1,8 +1,8 @@
 **Getting started:**
 
-To get the PALS project running on your local Cloud9 workspace, see the [README](../blob/master/README.md).
+To get the PALS project running on your local Cloud9 workspace and/or Heroku, see the [README](../blob/master/README.md).
 
-To get it running on Heroku, click on the [Heroku](Heroku) link in the sidebar.
+To troubleshoot Heroku, click on the [Heroku](Heroku) link in the sidebar.
 
 To view a list of useful Git commands, click on the [Git](Git) link, also in the sidebar.
 
