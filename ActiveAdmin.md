@@ -33,6 +33,8 @@ The menu bar for ActiveAdmin is ordered according to the `menu priority` specifi
 
 • `controller` defines controller actions on the resource like create, edit, and update.
 
+* `member_action` defines a controller action, but for a single resource (versus the collection)
+
 ---
 
 ### [_app/assets/stylesheets/active_admin.scss_](../tree/master/app/assets/stylesheets/active_admin.scss)
