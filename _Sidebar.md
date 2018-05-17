@@ -1,6 +1,6 @@
 * [Getting started](Home)
-* [Git](Git)
 * [Heroku](Heroku)
+* [Git](Git)
 
 **RAILS**
 * [Assets](Assets)
