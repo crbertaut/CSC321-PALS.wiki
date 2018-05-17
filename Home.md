@@ -1,1 +1,3 @@
-Welcome to the PALS project! We are developing a website for the Poweshiek Animal League Shelter in Grinnell, Iowa. At the time of writing, the PALS administration had expressed a desire for a Volunteer/Donor database that can generate reports, both on individuals and on the whole group. 
+Welcome to the PALS project! 
+
+We are developing a website for the **Poweshiek Animal League Shelter** in Grinnell, Iowa. As of May 2018, the PALS administration had expressed a desire for a volunteer/donor database that could generate reports, both for individuals and for the whole group. 
