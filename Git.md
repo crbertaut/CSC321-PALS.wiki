@@ -39,6 +39,8 @@ You should _**always pull first**_.
 
 `git commit -m ""` —&ensp;
 
+`git reset` —&ensp;
+
 ---
 
 ### —Pushing—
