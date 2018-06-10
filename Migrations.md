@@ -11,7 +11,7 @@ Migrations are created by running the following command:
 
 • **DO NOT** create the migration file manually; the file names are generated with timestamps, which is how Rails knows in which order to run the migrations.
 
-• **DO NOT** ever delete or modify migrations. Again, it messes things up.
+• **DO NOT** ever delete or modify migrations **except** using `rollback` (see below). Again, it messes things up.
 
 New migrations are applied to the database by executing the following command:
 
