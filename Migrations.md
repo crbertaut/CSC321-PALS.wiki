@@ -18,3 +18,9 @@ New migrations are applied to the database by executing the following command:
 ```
    rake db:migrate
 ```
+
+If you make a mistake and need to undo one or more recent migrations, you can use the command:
+
+```
+   rake db:rollback
+```
